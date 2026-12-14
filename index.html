@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Владимир Заворотний — О себе</title>
+  <!-- Подключение Tailwind CSS и шрифта Inter -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            sand: { 50: '#FAF8F5', 100: '#F3EFEA', 200: '#E6DDD2', 500: '#B5835A', 600: '#9A6B44' },
+            ink: { 800: '#1E242B', 900: '#14181D' },
+            skyaccent: { 100: '#E6F2FA', 500: '#3B82F6', 600: '#2563EB' }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-sand-50 text-ink-800 antialiased selection:bg-sand-200 selection:text-ink-900">
+
+  <!-- Навигация -->
+  <header class="sticky top-0 z-40 bg-sand-50/85 backdrop-blur-md border-b border-sand-200/70">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="font-extrabold text-lg tracking-tight text-ink-900 flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-sand-500"></span>
+        <span>В. Заворотний</span>
+      </a>
+      <nav class="flex items-center gap-3 sm:gap-6 text-xs sm:text-sm font-medium text-ink-800/80">
+        <a href="#about" class="hover:text-sand-600 transition-colors py-2">О себе</a>
+        <a href="#education" class="hover:text-sand-600 transition-colors py-2">Образование</a>
+        <a href="#languages" class="hover:text-sand-600 transition-colors py-2">Языки</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-14 space-y-16 sm:space-y-24">
+
+    <!-- 1. Hero-секция -->
+    <section class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
+      <div class="md:col-span-7 space-y-6 order-2 md:order-1">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand-100 border border-sand-200 text-xs font-semibold text-sand-600">
+          <span>Краснодар</span>
+          <span>•</span>
+          <span>Цифровая экономика</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink-900 leading-tight">
+          Владимир Заворотний
+        </h1>
+
+        <p class="text-base sm:text-lg text-ink-800/80 leading-relaxed">
+          Мне 18 лет. Я студент факультета «Цифровая экономика» КубГАУ. Интересуюсь экономикой, маркетингом, видеосъемкой, иностранными языками и открываю для себя новые страны.
+        </p>
+
+        <!-- Ключевые цифры в бейджах -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          <div class="bg-white p-3.5 rounded-2xl border border-sand-200/80 shadow-sm">
+            <div class="text-xl sm:text-2xl font-extrabold text-sand-600">18 лет</div>
+            <div class="text-xs text-ink-800/70 mt-0.5">Возраст</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-sand-200/80 shadow-sm">
+            <div class="text-xl sm:text-2xl font-extrabold text-skyaccent-600">8 стран</div>
+            <div class="text-xs text-ink-800/70 mt-0.5">Посетил</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-sand-200/80 shadow-sm">
+            <div class="text-xl sm:text-2xl font-extrabold text-sand-600">3 языка</div>
+            <div class="text-xs text-ink-800/70 mt-0.5">EN, DE (B1), ZH</div>
+          </div>
+          <div class="bg-white p-3.5 rounded-2xl border border-sand-200/80 shadow-sm">
+            <div class="text-xl sm:text-2xl font-extrabold text-ink-900">Права</div>
+            <div class="text-xs text-ink-800/70 mt-0.5">Сдал экзамен</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Фото 1: Главное фото -->
+      <div class="md:col-span-5 order-1 md:order-2">
+        <div class="relative rounded-3xl overflow-hidden shadow-lg border-4 border-white bg-sand-100 aspect-[3/4] max-w-sm mx-auto">
+          <img
+            src="GEM_PHOTO_DFA958F1-6468-4B93-82AB-660AEDAB9EEB_L0_001_recent_photo_5F55396A-BD4B-40B5-B3B1-0124CF83A0AA.jpg"
+            alt="Владимир Заворотний"
+            onerror="this.src='https://placehold.co/600x800/E6DDD2/1E242B?text=Владимир+Заворотний'"
+            class="w-full h-full object-cover object-top"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Секция «О себе и интересы» -->
+    <section id="about" class="scroll-mt-20 space-y-8">
+      <div class="bg-white rounded-3xl p-6 sm:p-10 border border-sand-200/80 shadow-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <!-- Фото 2: Крупный портрет -->
+          <div class="md:col-span-4">
+            <div class="rounded-2xl overflow-hidden aspect-square bg-sand-100 border border-sand-200 shadow-inner max-w-xs mx-auto">
+              <img
+                src="GEM_PHOTO_D8872AC0-E3FA-4317-8925-444DEEAB6A50_L0_001_recent_photo_5218AA91-7722-458F-BEEC-A8FEF903CDD8.jpg"
+                alt="Портрет Владимира Заворотнего"
+                onerror="this.src='https://placehold.co/500x500/E6DDD2/1E242B?text=Портрет'"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Текст о себе -->
+          <div class="md:col-span-8 space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-bold text-ink-900">О себе и интересах</h2>
+            <p class="text-ink-800/80 leading-relaxed text-sm sm:text-base">
+              Меня зовут Владимир, мне 18 лет. Недавно я успешно сдал на водительские права и теперь уверенно чувствую себя за рулём. В свободное время люблю снимать видео, смотреть хорошее кино, а также следить за социальными сетями и современными медиатрендами.
+            </p>
+            <p class="text-ink-800/80 leading-relaxed text-sm sm:text-base">
+              В учёбе и развитии меня больше всего привлекают экономика и маркетинг — мне интересно, как работают бренды и цифровая среда. А ещё я обожаю путешествия: к 18 годам успел побывать уже в 8 странах.
+            </p>
+          </div>
+        </div>
+
+        <!-- Карточки увлечений -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-8 pt-8 border-t border-sand-100">
+          <div class="p-4 rounded-2xl bg-sand-50 border border-sand-200/60 flex items-start gap-3.5">
+            <span class="text-2xl shrink-0" aria-hidden="true">🎬</span>
+            <div>
+              <h3 class="font-semibold text-ink-900 text-sm">Видеосъемка и кино</h3>
+              <p class="text-xs text-ink-800/70 mt-1">Люблю снимать ролики и смотреть атмосферные фильмы.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-sand-50 border border-sand-200/60 flex items-start gap-3.5">
+            <span class="text-2xl shrink-0" aria-hidden="true">📱</span>
+            <div>
+              <h3 class="font-semibold text-ink-900 text-sm">Соцсети и контент</h3>
+              <p class="text-xs text-ink-800/70 mt-1">Слежу за диджитал-культурой, форматами и блогингом.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-sand-50 border border-sand-200/60 flex items-start gap-3.5">
+            <span class="text-2xl shrink-0" aria-hidden="true">📈</span>
+            <div>
+              <h3 class="font-semibold text-ink-900 text-sm">Экономика и маркетинг</h3>
+              <p class="text-xs text-ink-800/70 mt-1">Изучаю продвижение, аналитику и цифровые рынки.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-skyaccent-100/60 border border-skyaccent-500/20 flex items-start gap-3.5">
+            <span class="text-2xl shrink-0" aria-hidden="true">✈️</span>
+            <div>
+              <h3 class="font-semibold text-ink-900 text-sm">Путешествия (8 стран)</h3>
+              <p class="text-xs text-ink-800/70 mt-1">Открываю новые культуры, города и маршруты по миру.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-sand-50 border border-sand-200/60 flex items-start gap-3.5 sm:col-span-2 lg:col-span-2">
+            <span class="text-2xl shrink-0" aria-hidden="true">🚗</span>
+            <div>
+              <h3 class="font-semibold text-ink-900 text-sm">Вождение автомобиля</h3>
+              <p class="text-xs text-ink-800/70 mt-1">Сдал экзамены и получил водительское удостоверение.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Секция «Образование» -->
+    <section id="education" class="scroll-mt-20 space-y-6">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink-900">Образование</h2>
+        <p class="text-sm text-ink-800/70 mt-1">Школьная база и высшее образование в Краснодаре</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Карточка 1: Гимназия № 36 (Фото 5) -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-sand-200/80 shadow-sm flex flex-col">
+          <div class="aspect-[16/10] bg-sand-100 overflow-hidden">
+            <img
+              src="GEM_PHOTO_0C624D01-5F78-4FDF-A8E4-A95D9F7E8BDD_L0_001_recent_photo_8C41B280-3B7D-4892-B796-5CA5A461DF47.jpg"
+              alt="Гимназия № 36, Краснодар"
+              onerror="this.src='https://placehold.co/800x500/E6DDD2/1E242B?text=Гимназия+№+36'"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-sand-100 text-sand-600 text-xs font-semibold mb-2">
+                Школьное образование
+              </span>
+              <h3 class="text-xl font-bold text-ink-900">Гимназия № 36</h3>
+              <p class="text-sm text-ink-800/75 mt-1.5 leading-relaxed">
+                г. Краснодар. Фундаментальная подготовка, углублённое изучение иностранных языков и активная школьная жизнь.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 2: КубГАУ (Фото 6) -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-sand-200/80 shadow-sm flex flex-col">
+          <div class="aspect-[16/10] bg-sand-100 overflow-hidden">
+            <img
+              src="GEM_PHOTO_1C2B654D-410C-4747-9438-31C4B613CDD8_L0_001_recent_photo_F6786164-7169-486A-8BAA-F2D3A7971492.jpg"
+              alt="Кубанский государственный аграрный университет"
+              onerror="this.src='https://placehold.co/800x500/E6DDD2/1E242B?text=КубГАУ'"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-skyaccent-100 text-skyaccent-600 text-xs font-semibold mb-2">
+                Высшее образование • Студент
+              </span>
+              <h3 class="text-xl font-bold text-ink-900">КубГАУ</h3>
+              <p class="text-sm font-medium text-sand-600 mt-0.5">Факультет «Цифровая экономика»</p>
+              <p class="text-sm text-ink-800/75 mt-1.5 leading-relaxed">
+                Кубанский государственный аграрный университет. Осваиваю современные экономические инструменты, аналитику и цифровой маркетинг.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Секция «Языки и сертификаты» -->
+    <section id="languages" class="scroll-mt-20 space-y-8">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink-900">Языки и сертификаты</h2>
+        <p class="text-sm text-ink-800/70 mt-1">Изучаю иностранные языки с детства и подтверждаю уровень международными экзаменами</p>
+      </div>
+
+      <!-- Карточки языков -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-white p-5 rounded-3xl border border-sand-200/80 shadow-sm space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-lg text-ink-900">🇬🇧 Английский</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-skyaccent-100 text-skyaccent-600 text-xs font-semibold">С 7 лет</span>
+          </div>
+          <p class="text-xs sm:text-sm text-ink-800/75 leading-relaxed">
+            Многолетняя практика, обучение в международной школе MLI International Schools (аккредитация British Council).
+          </p>
+        </div>
+
+        <div class="bg-white p-5 rounded-3xl border border-sand-200/80 shadow-sm space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-lg text-ink-900">🇩🇪 Немецкий</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-sand-100 text-sand-600 text-xs font-semibold">B1 • С 8 лет</span>
+          </div>
+          <p class="text-xs sm:text-sm text-ink-800/75 leading-relaxed">
+            Официальный сертификат Goethe-Zertifikat B1 (февраль 2026): Говорение — 85/100, Письмо — 82/100.
+          </p>
+        </div>
+
+        <div class="bg-white p-5 rounded-3xl border border-sand-200/80 shadow-sm space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-lg text-ink-900">🇨🇳 Китайский</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-sand-100 text-ink-800/70 text-xs font-semibold">Базовый опыт</span>
+          </div>
+          <p class="text-xs sm:text-sm text-ink-800/75 leading-relaxed">
+            Изучал ранее — познакомился с фонетикой, тонами и основами иероглифики.
+          </p>
+        </div>
+      </div>
+
+      <!-- Галерея сертификатов (Фото 3 и Фото 4) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <!-- Сертификат 1: Goethe-Zertifikat B1 (Фото 3) -->
+        <button
+          type="button"
+          onclick="openLightbox('GEM_PHOTO_1935D41B-D166-41AC-88E9-F1F526483ED0_L0_001_recent_photo_F0B93F5D-C1ED-4099-B987-C6FB2670A33E.jpg', 'Goethe-Zertifikat B1 — Немецкий язык (Sprechen 85, Schreiben 82)')"
+          class="group text-left bg-white p-4 rounded-3xl border border-sand-200/80 shadow-sm hover:shadow-md transition-all focus:outline-none focus:ring-2 focus:ring-sand-500"
+        >
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden bg-sand-100 relative">
+            <img
+              src="GEM_PHOTO_1935D41B-D166-41AC-88E9-F1F526483ED0_L0_001_recent_photo_F0B93F5D-C1ED-4099-B987-C6FB2670A33E.jpg"
+              alt="Сертификат Goethe-Zertifikat B1"
+              onerror="this.src='https://placehold.co/600x800/E6DDD2/1E242B?text=Goethe-Zertifikat+B1'"
+              class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+            />
+            <span class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-ink-900/75 text-white text-xs font-medium backdrop-blur-sm">
+              🔍 Увеличить
+            </span>
+          </div>
+          <div class="pt-3 px-1">
+            <h3 class="font-bold text-ink-900 text-sm sm:text-base">Goethe-Zertifikat B1</h3>
+            <p class="text-xs text-ink-800/70 mt-0.5">Немецкий язык • Выдан в феврале 2026</p>
+          </div>
+        </button>
+
+        <!-- Сертификат 2: MLI International Schools (Фото 4) -->
+        <button
+          type="button"
+          onclick="openLightbox('GEM_PHOTO_8FFA5DB9-55B0-4CEE-8458-C5BCDAB944A6_L0_001_recent_photo_65CA08BC-FED9-465D-8B94-47CB9BD0411F.jpg', 'Certificate of Achievement — MLI International Schools (Английский язык)')"
+          class="group text-left bg-white p-4 rounded-3xl border border-sand-200/80 shadow-sm hover:shadow-md transition-all focus:outline-none focus:ring-2 focus:ring-sand-500"
+        >
+          <div class="aspect-[3/4] rounded-2xl overflow-hidden bg-sand-100 relative">
+            <img
+              src="GEM_PHOTO_8FFA5DB9-55B0-4CEE-8458-C5BCDAB944A6_L0_001_recent_photo_65CA08BC-FED9-465D-8B94-47CB9BD0411F.jpg"
+              alt="Сертификат MLI International Schools по английскому языку"
+              onerror="this.src='https://placehold.co/600x800/E6DDD2/1E242B?text=MLI+English+Certificate'"
+              class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+            />
+            <span class="absolute bottom-3 right-3 px-3 py-1.5 rounded-full bg-ink-900/75 text-white text-xs font-medium backdrop-blur-sm">
+              🔍 Увеличить
+            </span>
+          </div>
+          <div class="pt-3 px-1">
+            <h3 class="font-bold text-ink-900 text-sm sm:text-base">MLI International Schools</h3>
+            <p class="text-xs text-ink-800/70 mt-0.5">Английский язык • British Council Accredited</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 5. Подвал (Footer) -->
+  <footer class="border-t border-sand-200/80 bg-white/60 mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 text-center text-xs sm:text-sm text-ink-800/70">
+      Владимир Заворотний • Личная страница
+    </div>
+  </footer>
+
+  <!-- Модальное окно (лайтбокс) для просмотра сертификатов -->
+  <div
+    id="lightbox"
+    onclick="closeLightbox(event)"
+    class="fixed inset-0 z-50 hidden bg-ink-900/85 backdrop-blur-sm p-4 flex items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="relative max-w-2xl w-full bg-white rounded-3xl p-3 sm:p-4 shadow-2xl space-y-3" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between gap-3 px-1">
+        <p id="lightbox-caption" class="text-xs sm:text-sm font-semibold text-ink-900 truncate"></p>
+        <button
+          type="button"
+          onclick="closeLightbox()"
+          class="px-3 py-1.5 rounded-full bg-sand-100 hover:bg-sand-200 text-ink-900 text-xs font-bold transition-colors shrink-0"
+        >
+          Закрыть ✕
+        </button>
+      </div>
+      <div class="max-h-[78vh] overflow-auto rounded-2xl bg-sand-50 flex justify-center">
+        <img id="lightbox-img" src="" alt="Просмотр сертификата" class="w-full h-auto object-contain" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Минимальный JS для лайтбокса -->
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    function openLightbox(src, caption) {
+      lightboxImg.src = src;
+      lightboxCaption.textContent = caption;
+      lightbox.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+    });
+  </script>
+</body>
+</html>
